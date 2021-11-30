@@ -1,3 +1,7 @@
+* PizaCloud サーバ作成　　
+![image](https://user-images.githubusercontent.com/11189596/144038893-6f06838f-7d3f-4e35-8c7d-dfeb071cde93.png)  
+￼
+
 * vim .gitconfig  
 ```
 [user]
